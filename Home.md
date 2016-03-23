@@ -1,7 +1,7 @@
 Welcome to the Arduino-Kit-3-22 wiki!
 
 
-"Servo + Joystick code 3/22:
+Servo + Joystick code 3/22:
 
 /*
  Controlling a servo position using a joystick from kit
@@ -23,4 +23,4 @@ void loop() {
   val = map(val, 0, 1023, 0, 180);     // scale it to use it with the servo (value between 0 and 180)
   myservo.write(val);                  // sets the servo position according to the scaled value
   delay(15);                           // waits for the servo to get there
-}"
+}
